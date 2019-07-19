@@ -1,8 +1,17 @@
-# How the mom-ocean FMS fork works
+# How this fork works
 
 The `gfdl/master` branch tracks the [upstream GFDL FMS repo](https://github.com/NOAA-GFDL/FMS). Updates are pulled there and then merged into `master` as required.
 
-We try and keep tags up to date with upstream, like so:
+Assuming remotes are configured like so:
+```
+$ git remote -v
+origin  git@github.com:mom-ocean/FMS.git (fetch)
+origin  git@github.com:mom-ocean/FMS.git (push)
+upstream        git@github.com:NOAA-GFDL/FMS.git (fetch)
+upstream        git@github.com:NOAA-GFDL/FMS.git (push)
+```
+
+We keep tags up to date with upstream, like so:
 ```
 $ git fetch upstream --tags
 $ git push origin master --tags
